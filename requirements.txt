@@ -1,0 +1,2 @@
+-r repo_analysis_tool/requirements.txt
+requests>=2.31,<3
